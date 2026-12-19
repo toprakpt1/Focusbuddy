@@ -48,7 +48,37 @@ Builds:
     ndk: 27.1.12297006
     output: android/app/build/outputs/apk/release/app-release-unsigned.apk
 
+  - versionName: 1.0.1
+    versionCode: 2
+    commit: 061e47011342061df0d323a51a2690e5daca6bc2
+    subdir: android/app
+    timeout: 14400
+    sudo:
+      - apt-get update
+      - apt-get install -y --no-install-recommends nodejs npm
+    init:
+      - cd ../..
+      - npm ci
+    gradle:
+      - yes
+    prebuild:
+      - cd ../..
+      - sed -i -e '1a "expo":{"autolinking":{"android":{"buildFromSource":[".*"]}}}' package.json
+      - sed -i '/jvmToolchain\|JavaVersion/s/17/21/' node_modules/@react-native/gradle-plugin/*/build.gradle.kts node_modules/@react-native/gradle-plugin/react-native-gradle-plugin/src/main/kotlin/com/facebook/react/utils/JdkConfiguratorUtils.kt
+      - npx expo prebuild -p android --clean
+      - sed -i -e '/signingConfig /d' android/app/build.gradle
+    scanignore:
+      - node_modules/react-native/sdks/hermesc/linux64-bin/hermesc
+      - node_modules/expo-modules-core/android/ExpoModulesCorePlugin.gradle
+      - node_modules/expo-modules-autolinking/scripts/android/autolinking_implementation.gradle
+      - node_modules/@react-native-async-storage/async-storage/android/build.gradle
+      - node_modules/@react-native-masked-view/masked-view/android/build.gradle
+    scandelete:
+      - node_modules
+    ndk: 27.1.12297006
+    output: android/app/build/outputs/apk/release/app-release-unsigned.apk
+
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: 1.0.0
-CurrentVersionCode: 1
+CurrentVersion: 1.0.1
+CurrentVersionCode: 2
