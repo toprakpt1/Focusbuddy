@@ -125,15 +125,16 @@ This app is built for people who want a **distraction-free, offline-friendly** f
 <!-- FEATURES -->
 ## Features
 
-- **Pomodoro Timer** — Focus & break cycles with customizable durations (10s test, 25 min, 45 min, 60 min)
-- **Animal Companions** — Choose a buddy; unlock more as you level up
-- **XP & Level System** — Earn XP for every completed session
-- **Daily Streaks** — Keep your streak alive with consistent focus sessions
+- **Pomodoro Timer** — Focus & break cycles with customizable durations (25 min, 45 min, 60 min or your own)
+- **11 Animal Companions** — Choose a buddy; unlock more as you level up
+- **XP & Level System** — Earn XP and coins for every completed session
+- **Daily Streaks & Streak Shield** — Keep your streak alive and protect it with a shield
+- **Daily Bonus** — Claim free coins every day
 - **Focus Heatmap** — Visualize your productivity over time
-- **Themes** — Warm pastel, Dark, and Paper themes
+- **Themes** — Warm pastel, Dark, Paper and more
 - **Keep Screen On** — Prevent display timeout during sessions
 - **Fully Offline** — No internet required; no trackers, no ads
-- **Bilingual** — English & Turkish support (more languages welcome!)
+- **20 Languages** — English, Turkish, Spanish, Japanese, Arabic and more
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -144,9 +145,17 @@ This app is built for people who want a **distraction-free, offline-friendly** f
 
 
 
-| Home & Timer | Profile & Stats | Shop |
+| Home | Focus Session | Profile |
 |---|---|---|
-| ![Screenshot 1][screenshot-1] | ![Screenshot 2][screenshot-2] | ![Screenshot 3][screenshot-3] |
+| ![Home screen][screenshot-1] | ![Focus session][screenshot-2] | ![Profile screen][screenshot-3] |
+
+| Shop | Settings |
+|---|---|
+| ![Shop screen][screenshot-4] | ![Settings screen][screenshot-5] |
+
+### Tab Transitions
+
+![Tab transitions between Home, Profile and Shop](docs/screenshots/tab-transition.gif)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -175,7 +184,7 @@ This app is built for people who want a **distraction-free, offline-friendly** f
 - [x] Companion unlock system
 - [x] Focus heatmap
 - [x] Theme support (Warm, Dark, Paper)
-- [x] English & Turkish localization
+- [x] 20-language localization
 - [ ] Widget support
 - [ ] Session history & export
 - [ ] More companions & moods
@@ -292,3 +301,5 @@ Project Link: [https://github.com/toprakpt1/Focusbuddy](https://github.com/topra
 [screenshot-1]: fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg
 [screenshot-2]: fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg
 [screenshot-3]: fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg
+[screenshot-4]: fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg
+[screenshot-5]: fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg

@@ -125,15 +125,16 @@ Bu uygulama, **reklamsız, takipsiz ve aboneliksiz** bir odak aracı arayanlar i
 <!-- FEATURES -->
 ## Özellikler
 
-- **Pomodoro Zamanlayıcı** — Özelleştirilebilir odak & mola süreleri (10 sn test, 25 dk, 45 dk, 60 dk)
-- **Hayvan Dostları** — Bir dost seç; seviye atladıkça yenilerinin kilidini aç
-- **XP & Seviye Sistemi** — Her tamamlanan seans için XP kazan
-- **Günlük Seri** — Düzenli odak seanslarıyla serini koru
+- **Pomodoro Zamanlayıcı** — Özelleştirilebilir odak & mola süreleri (25 dk, 45 dk, 60 dk veya kendi süren)
+- **11 Hayvan Dostu** — Bir dost seç; seviye atladıkça yenilerinin kilidini aç
+- **XP & Seviye Sistemi** — Her tamamlanan seans için XP ve para kazan
+- **Günlük Seri & Seri Kalkanı** — Serini koru ve kalkanla güvence altına al
+- **Günlük Bonus** — Her gün ücretsiz para topla
 - **Odak Haritası** — Zaman içindeki üretkenliğini görselleştir
-- **Temalar** — Sıcak pastel, Gece ve Kağıt temaları
+- **Temalar** — Sıcak pastel, Gece, Kağıt ve daha fazlası
 - **Ekran Hep Açık** — Seans sırasında ekran kapanmasını önle
 - **Tamamen Çevrimdışı** — İnternet gerektirmez; reklam ve takip yok
-- **Çift Dilli** — İngilizce & Türkçe desteği (daha fazla dil katkılarına açık!)
+- **20 Dil** — İngilizce, Türkçe, İspanyolca, Japonca, Arapça ve daha fazlası
 
 <p align="right">(<a href="#readme-top">başa dön</a>)</p>
 
@@ -144,9 +145,17 @@ Bu uygulama, **reklamsız, takipsiz ve aboneliksiz** bir odak aracı arayanlar i
 
 
 
-| Ana Sayfa & Zamanlayıcı | Profil & İstatistikler | Mağaza |
+| Ana Sayfa | Odak Seansı | Profil |
 |---|---|---|
-| ![Ekran Görüntüsü 1][screenshot-1] | ![Ekran Görüntüsü 2][screenshot-2] | ![Ekran Görüntüsü 3][screenshot-3] |
+| ![Ana Sayfa][screenshot-1] | ![Odak Seansı][screenshot-2] | ![Profil][screenshot-3] |
+
+| Mağaza | Ayarlar |
+|---|---|
+| ![Mağaza][screenshot-4] | ![Ayarlar][screenshot-5] |
+
+### Sekme Geçişleri
+
+![Ana Sayfa, Profil ve Mağaza arasındaki sekme geçişleri](docs/screenshots/tab-transition.gif)
 
 <p align="right">(<a href="#readme-top">başa dön</a>)</p>
 
@@ -175,7 +184,7 @@ Bu uygulama, **reklamsız, takipsiz ve aboneliksiz** bir odak aracı arayanlar i
 - [x] Dost kilidi açma sistemi
 - [x] Odak haritası
 - [x] Tema desteği (Sıcak, Gece, Kağıt)
-- [x] İngilizce & Türkçe yerelleştirme
+- [x] 20 dil desteği
 - [ ] Widget desteği
 - [ ] Seans geçmişi & dışa aktarma
 - [ ] Daha fazla dost ve ruh hali
@@ -282,3 +291,5 @@ Proje Bağlantısı: [https://github.com/toprakpt1/Focusbuddy](https://github.co
 [screenshot-1]: fastlane/metadata/android/tr/images/phoneScreenshots/1.jpg
 [screenshot-2]: fastlane/metadata/android/tr/images/phoneScreenshots/2.jpg
 [screenshot-3]: fastlane/metadata/android/tr/images/phoneScreenshots/3.jpg
+[screenshot-4]: fastlane/metadata/android/tr/images/phoneScreenshots/4.jpg
+[screenshot-5]: fastlane/metadata/android/tr/images/phoneScreenshots/5.jpg

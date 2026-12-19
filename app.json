@@ -20,7 +20,7 @@
     "android": {
       "versionCode": 1,
       "adaptiveIcon": {
-        "foregroundImage": "./assets/icons/android/ic_launcher-web.png",
+        "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#d29664"
       },
       "package": "com.focusbuddy.app",
