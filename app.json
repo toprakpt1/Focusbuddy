@@ -1,0 +1,81 @@
+{
+  "expo": {
+    "name": "FocusBuddy",
+    "slug": "focusbuddy",
+    "version": "1.0.0",
+    "owner": "toprakpt1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "focusbuddy",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#d29664"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.focusbuddy.app"
+    },
+    "android": {
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icons/android/ic_launcher-web.png",
+        "backgroundColor": "#d29664"
+      },
+      "package": "com.focusbuddy.app",
+      "edgeToEdgeEnabled": false,
+      "predictiveBackGestureEnabled": false,
+      "softwareKeyboardLayoutMode": "pan",
+      "splash": {
+        "image": "./assets/splash-icon.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#d29664"
+      },
+      "permissions": [
+        "android.permission.VIBRATE"
+      ]
+    },
+    "androidNavigationBar": {
+      "backgroundColor": "#EBDFD0",
+      "barStyle": "dark-content"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-navigation-bar",
+        {
+          "backgroundColor": "#EBDFD0",
+          "barStyle": "dark",
+          "visibility": "visible",
+          "position": "relative"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "blockedPermissions": [
+              "android.permission.RECORD_AUDIO",
+              "android.permission.READ_EXTERNAL_STORAGE",
+              "android.permission.WRITE_EXTERNAL_STORAGE"
+            ]
+          }
+        }
+      ],
+      "expo-localization",
+      "expo-font"
+    ],
+    "extra": {
+      "router": {},
+      "developer": {
+        "name": "Toprak Talha Karcılar",
+        "email": "topraktalhakarcilar7@gmail.com",
+        "website": "https://app-focusbuddy.netlify.app/"
+      }
+    }
+  }
+}
